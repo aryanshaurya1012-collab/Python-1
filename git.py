@@ -1503,3 +1503,4 @@ Commit #501 | Meme: My code doesn't work, I have no idea why. My code works, I h
 Commit #502 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #503 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #504 | Meme: In case of fire: git commit, git push, leave building.
+Commit #505 | Meme: Deleting code is better than writing code.
