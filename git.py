@@ -1984,3 +1984,4 @@ Commit #982 | Meme: In case of fire: git commit, git push, leave building.
 Commit #983 | Meme: In case of fire: git commit, git push, leave building.
 Commit #984 | Meme: Real programmers count from 0.
 Commit #985 | Meme: Real programmers count from 0.
+Commit #986 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
