@@ -1034,3 +1034,4 @@ Commit #32 | Meme: Software and cathedrals are much the same – first we build 
 Commit #33 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #34 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #35 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
+Commit #36 | Meme: To understand recursion, you must first understand recursion.
