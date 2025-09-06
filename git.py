@@ -1059,3 +1059,4 @@ Commit #57 | Meme: There are 10 types of people: those who understand binary, an
 Commit #58 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #59 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #60 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #61 | Meme: To understand recursion, you must first understand recursion.
