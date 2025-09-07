@@ -1665,3 +1665,4 @@ Commit #663 | Meme: Deleting code is better than writing code.
 Commit #664 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #665 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #666 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #667 | Meme: Hide and seek champion since 1958: ';' in C/C++
