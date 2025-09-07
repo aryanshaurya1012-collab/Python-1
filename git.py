@@ -1105,3 +1105,4 @@ Commit #103 | Meme: To understand recursion, you must first understand recursion
 Commit #104 | Meme: Deleting code is better than writing code.
 Commit #105 | Meme: To understand recursion, you must first understand recursion.
 Commit #106 | Meme: There are 10 types of people: those who understand binary, and those who don't.
+Commit #107 | Meme: There's no place like 127.0.0.1
