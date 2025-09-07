@@ -1587,3 +1587,4 @@ Commit #585 | Meme: Real programmers count from 0.
 Commit #586 | Meme: Real programmers count from 0.
 Commit #587 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #588 | Meme: There are 10 types of people: those who understand binary, and those who don't.
+Commit #589 | Meme: It's not a bug, it's an undocumented feature.
