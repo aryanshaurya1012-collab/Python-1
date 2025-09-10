@@ -1048,3 +1048,4 @@ Commit #46 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #47 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #48 | Meme: To understand recursion, you must first understand recursion.
 Commit #49 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
+Commit #50 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
