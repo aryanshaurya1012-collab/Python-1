@@ -1643,3 +1643,4 @@ Commit #641 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #642 | Meme: In case of fire: git commit, git push, leave building.
 Commit #643 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #644 | Meme: It's not a bug, it's an undocumented feature.
+Commit #645 | Meme: Real programmers count from 0.
