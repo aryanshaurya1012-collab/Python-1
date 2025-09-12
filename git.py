@@ -1214,3 +1214,4 @@ Commit #212 | Meme: There are 10 types of people: those who understand binary, a
 Commit #213 | Meme: Real programmers count from 0.
 Commit #214 | Meme: There's no place like 127.0.0.1
 Commit #215 | Meme: Real programmers count from 0.
+Commit #216 | Meme: In case of fire: git commit, git push, leave building.
