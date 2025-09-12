@@ -1884,3 +1884,4 @@ Commit #882 | Meme: There's no place like 127.0.0.1
 Commit #883 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #884 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #885 | Meme: Works on my machine! ¯\_(ツ)_/¯
+Commit #886 | Meme: To understand recursion, you must first understand recursion.
