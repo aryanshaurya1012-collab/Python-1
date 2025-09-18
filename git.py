@@ -1590,3 +1590,4 @@ Commit #588 | Meme: There are 10 types of people: those who understand binary, a
 Commit #589 | Meme: It's not a bug, it's an undocumented feature.
 Commit #590 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #591 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
+Commit #592 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
