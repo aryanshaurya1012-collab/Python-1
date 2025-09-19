@@ -1006,3 +1006,4 @@ Commit #4 | Meme: My code doesn't work, I have no idea why. My code works, I hav
 Commit #5 | Meme: To understand recursion, you must first understand recursion.
 Commit #6 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #7 | Meme: There are 10 types of people: those who understand binary, and those who don't.
+Commit #8 | Meme: Real programmers count from 0.
