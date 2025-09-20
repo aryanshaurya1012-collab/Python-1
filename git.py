@@ -1824,3 +1824,4 @@ Commit #822 | Meme: It's not a bug, it's an undocumented feature.
 Commit #823 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #824 | Meme: In case of fire: git commit, git push, leave building.
 Commit #825 | Meme: Real programmers count from 0.
+Commit #826 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
