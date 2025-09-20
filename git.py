@@ -1123,3 +1123,4 @@ Commit #121 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #122 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #123 | Meme: To understand recursion, you must first understand recursion.
 Commit #124 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #125 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
