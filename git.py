@@ -1468,3 +1468,4 @@ Commit #466 | Meme: To understand recursion, you must first understand recursion
 Commit #467 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #468 | Meme: In case of fire: git commit, git push, leave building.
 Commit #469 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
+Commit #470 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
