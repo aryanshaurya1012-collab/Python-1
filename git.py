@@ -1723,3 +1723,4 @@ Commit #721 | Meme: Software and cathedrals are much the same – first we build
 Commit #722 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #723 | Meme: Real programmers count from 0.
 Commit #724 | Meme: To understand recursion, you must first understand recursion.
+Commit #725 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
