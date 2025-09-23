@@ -1016,3 +1016,4 @@ Commit #14 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #15 | Meme: To understand recursion, you must first understand recursion.
 Commit #16 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #17 | Meme: Real programmers count from 0.
+Commit #18 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
