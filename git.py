@@ -1385,3 +1385,4 @@ Commit #383 | Meme: It's not a bug, it's an undocumented feature.
 Commit #384 | Meme: It's not a bug, it's an undocumented feature.
 Commit #385 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #386 | Meme: It's not a bug, it's an undocumented feature.
+Commit #387 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
