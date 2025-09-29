@@ -1096,3 +1096,4 @@ Commit #94 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #95 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #96 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #97 | Meme: Works on my machine! ¯\_(ツ)_/¯
+Commit #98 | Meme: Real programmers count from 0.
