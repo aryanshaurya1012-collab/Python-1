@@ -1260,3 +1260,4 @@ Commit #258 | Meme: Real programmers count from 0.
 Commit #259 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #260 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #261 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #262 | Meme: It's not a bug, it's an undocumented feature.
