@@ -1542,3 +1542,4 @@ Commit #540 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #541 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #542 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #543 | Meme: Real programmers count from 0.
+Commit #544 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
