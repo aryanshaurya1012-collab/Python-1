@@ -1074,3 +1074,4 @@ Commit #72 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #73 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #74 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #75 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #76 | Meme: There's no place like 127.0.0.1
