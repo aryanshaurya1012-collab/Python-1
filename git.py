@@ -1742,3 +1742,4 @@ Commit #740 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #741 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #742 | Meme: Deleting code is better than writing code.
 Commit #743 | Meme: Deleting code is better than writing code.
+Commit #744 | Meme: Hide and seek champion since 1958: ';' in C/C++
