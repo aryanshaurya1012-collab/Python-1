@@ -1013,3 +1013,4 @@ Commit #11 | Meme: Software and cathedrals are much the same – first we build 
 Commit #12 | Meme: Real programmers count from 0.
 Commit #13 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #14 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #15 | Meme: To understand recursion, you must first understand recursion.
