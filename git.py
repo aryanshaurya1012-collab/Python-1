@@ -1070,3 +1070,4 @@ Commit #68 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #69 | Meme: To understand recursion, you must first understand recursion.
 Commit #70 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #71 | Meme: Deleting code is better than writing code.
+Commit #72 | Meme: Hide and seek champion since 1958: ';' in C/C++
