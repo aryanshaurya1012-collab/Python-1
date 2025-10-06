@@ -1982,3 +1982,4 @@ Commit #980 | Meme: It's not a bug, it's an undocumented feature.
 Commit #981 | Meme: Deleting code is better than writing code.
 Commit #982 | Meme: In case of fire: git commit, git push, leave building.
 Commit #983 | Meme: In case of fire: git commit, git push, leave building.
+Commit #984 | Meme: Real programmers count from 0.
