@@ -1885,3 +1885,4 @@ Commit #883 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #884 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #885 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #886 | Meme: To understand recursion, you must first understand recursion.
+Commit #887 | Meme: Real programmers count from 0.
