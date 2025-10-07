@@ -1582,3 +1582,4 @@ Commit #580 | Meme: Software and cathedrals are much the same – first we build
 Commit #581 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #582 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #583 | Meme: It's not a bug, it's an undocumented feature.
+Commit #584 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
