@@ -1011,3 +1011,4 @@ Commit #9 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #10 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #11 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #12 | Meme: Real programmers count from 0.
+Commit #13 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
