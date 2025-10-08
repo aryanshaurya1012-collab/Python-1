@@ -1563,3 +1563,4 @@ Commit #561 | Meme: A SQL query walks into a bar, walks up to two tables and ask
 Commit #562 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #563 | Meme: There's no place like 127.0.0.1
 Commit #564 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
+Commit #565 | Meme: Real programmers count from 0.
