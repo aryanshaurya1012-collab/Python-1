@@ -1631,3 +1631,4 @@ Commit #629 | Meme: A SQL query walks into a bar, walks up to two tables and ask
 Commit #630 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #631 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #632 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
+Commit #633 | Meme: Hide and seek champion since 1958: ';' in C/C++
