@@ -1644,3 +1644,4 @@ Commit #642 | Meme: In case of fire: git commit, git push, leave building.
 Commit #643 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #644 | Meme: It's not a bug, it's an undocumented feature.
 Commit #645 | Meme: Real programmers count from 0.
+Commit #646 | Meme: Hide and seek champion since 1958: ';' in C/C++
