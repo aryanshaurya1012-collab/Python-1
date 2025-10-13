@@ -1658,3 +1658,4 @@ Commit #656 | Meme: To understand recursion, you must first understand recursion
 Commit #657 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #658 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #659 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
+Commit #660 | Meme: It's not a bug, it's an undocumented feature.
