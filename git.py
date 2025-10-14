@@ -1164,3 +1164,4 @@ Commit #162 | Meme: To understand recursion, you must first understand recursion
 Commit #163 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #164 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #165 | Meme: Deleting code is better than writing code.
+Commit #166 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
