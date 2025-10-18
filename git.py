@@ -1255,3 +1255,4 @@ Commit #253 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #254 | Meme: It's not a bug, it's an undocumented feature.
 Commit #255 | Meme: There's no place like 127.0.0.1
 Commit #256 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #257 | Meme: There are 10 types of people: those who understand binary, and those who don't.
