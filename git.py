@@ -1865,3 +1865,4 @@ Commit #863 | Meme: In case of fire: git commit, git push, leave building.
 Commit #864 | Meme: It's not a bug, it's an undocumented feature.
 Commit #865 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #866 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #867 | Meme: Hide and seek champion since 1958: ';' in C/C++
