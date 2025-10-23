@@ -1699,3 +1699,4 @@ Commit #697 | Meme: Software and cathedrals are much the same – first we build
 Commit #698 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #699 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #700 | Meme: Real programmers count from 0.
+Commit #701 | Meme: In case of fire: git commit, git push, leave building.
