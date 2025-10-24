@@ -1000,3 +1000,4 @@ Commit #998 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #999 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #1000 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #1 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
+Commit #2 | Meme: Deleting code is better than writing code.
