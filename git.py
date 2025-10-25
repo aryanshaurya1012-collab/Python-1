@@ -1846,3 +1846,4 @@ Commit #844 | Meme: Software and cathedrals are much the same – first we build
 Commit #845 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #846 | Meme: Deleting code is better than writing code.
 Commit #847 | Meme: Real programmers count from 0.
+Commit #848 | Meme: In case of fire: git commit, git push, leave building.
