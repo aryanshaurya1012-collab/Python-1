@@ -1992,3 +1992,4 @@ Commit #990 | Meme: In case of fire: git commit, git push, leave building.
 Commit #991 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #992 | Meme: Deleting code is better than writing code.
 Commit #993 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #994 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
