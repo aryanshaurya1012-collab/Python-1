@@ -1116,3 +1116,4 @@ Commit #114 | Meme: 99 little bugs in the code. Take one down, patch it around. 
 Commit #115 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #116 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #117 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
+Commit #118 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
