@@ -1082,3 +1082,4 @@ Commit #80 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #81 | Meme: Deleting code is better than writing code.
 Commit #82 | Meme: Deleting code is better than writing code.
 Commit #83 | Meme: To understand recursion, you must first understand recursion.
+Commit #84 | Meme: Hide and seek champion since 1958: ';' in C/C++
