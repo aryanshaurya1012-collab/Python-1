@@ -1470,3 +1470,4 @@ Commit #468 | Meme: In case of fire: git commit, git push, leave building.
 Commit #469 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #470 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #471 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
+Commit #472 | Meme: It's not a bug, it's an undocumented feature.
