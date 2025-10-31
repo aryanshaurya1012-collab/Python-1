@@ -1986,3 +1986,4 @@ Commit #984 | Meme: Real programmers count from 0.
 Commit #985 | Meme: Real programmers count from 0.
 Commit #986 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #987 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
+Commit #988 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
