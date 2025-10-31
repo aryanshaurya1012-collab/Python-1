@@ -1600,3 +1600,4 @@ Commit #598 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #599 | Meme: In case of fire: git commit, git push, leave building.
 Commit #600 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #601 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
+Commit #602 | Meme: Why do Java developers wear glasses? Because they don't C#.
