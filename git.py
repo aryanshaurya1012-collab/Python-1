@@ -1518,3 +1518,4 @@ Commit #516 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #517 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #518 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #519 | Meme: Deleting code is better than writing code.
+Commit #520 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
