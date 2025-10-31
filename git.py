@@ -1879,3 +1879,4 @@ Commit #877 | Meme: It's not a bug, it's an undocumented feature.
 Commit #878 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #879 | Meme: It's not a bug, it's an undocumented feature.
 Commit #880 | Meme: To understand recursion, you must first understand recursion.
+Commit #881 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
