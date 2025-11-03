@@ -1131,3 +1131,4 @@ Commit #129 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #130 | Meme: It's not a bug, it's an undocumented feature.
 Commit #131 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #132 | Meme: It's not a bug, it's an undocumented feature.
+Commit #133 | Meme: Deleting code is better than writing code.
