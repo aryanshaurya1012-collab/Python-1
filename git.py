@@ -1383,3 +1383,4 @@ Commit #381 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #382 | Meme: Deleting code is better than writing code.
 Commit #383 | Meme: It's not a bug, it's an undocumented feature.
 Commit #384 | Meme: It's not a bug, it's an undocumented feature.
+Commit #385 | Meme: Hide and seek champion since 1958: ';' in C/C++
