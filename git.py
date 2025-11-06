@@ -1962,3 +1962,4 @@ Commit #960 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #961 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #962 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #963 | Meme: Hide and seek champion since 1958: ';' in C/C++
+Commit #964 | Meme: There's no place like 127.0.0.1
