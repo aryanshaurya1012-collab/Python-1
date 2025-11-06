@@ -1340,3 +1340,4 @@ Commit #338 | Meme: It's not a bug, it's an undocumented feature.
 Commit #339 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #340 | Meme: Real programmers count from 0.
 Commit #341 | Meme: Deleting code is better than writing code.
+Commit #342 | Meme: In case of fire: git commit, git push, leave building.
