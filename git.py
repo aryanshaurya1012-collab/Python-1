@@ -1678,3 +1678,4 @@ Commit #676 | Meme: To understand recursion, you must first understand recursion
 Commit #677 | Meme: Real programmers count from 0.
 Commit #678 | Meme: To understand recursion, you must first understand recursion.
 Commit #679 | Meme: It's not a bug, it's an undocumented feature.
+Commit #680 | Meme: Hide and seek champion since 1958: ';' in C/C++
