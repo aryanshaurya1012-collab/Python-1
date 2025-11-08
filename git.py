@@ -1178,3 +1178,4 @@ Commit #176 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #177 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #178 | Meme: It's not a bug, it's an undocumented feature.
 Commit #179 | Meme: Deleting code is better than writing code.
+Commit #180 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
