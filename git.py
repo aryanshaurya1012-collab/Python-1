@@ -1875,3 +1875,4 @@ Commit #873 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #874 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #875 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #876 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
+Commit #877 | Meme: It's not a bug, it's an undocumented feature.
