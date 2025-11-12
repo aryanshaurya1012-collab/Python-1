@@ -1356,3 +1356,4 @@ Commit #354 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #355 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #356 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #357 | Meme: Deleting code is better than writing code.
+Commit #358 | Meme: Why do Java developers wear glasses? Because they don't C#.
