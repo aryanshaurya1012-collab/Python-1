@@ -1285,3 +1285,4 @@ Commit #283 | Meme: A SQL query walks into a bar, walks up to two tables and ask
 Commit #284 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #285 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #286 | Meme: Works on my machine! ¯\_(ツ)_/¯
+Commit #287 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
