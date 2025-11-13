@@ -1195,3 +1195,4 @@ Commit #193 | Meme: A SQL query walks into a bar, walks up to two tables and ask
 Commit #194 | Meme: In case of fire: git commit, git push, leave building.
 Commit #195 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #196 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
+Commit #197 | Meme: Hide and seek champion since 1958: ';' in C/C++
