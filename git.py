@@ -1959,3 +1959,4 @@ Commit #957 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #958 | Meme: Real programmers count from 0.
 Commit #959 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #960 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #961 | Meme: Why do Java developers wear glasses? Because they don't C#.
