@@ -1197,3 +1197,4 @@ Commit #195 | Meme: A SQL query walks into a bar, walks up to two tables and ask
 Commit #196 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #197 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #198 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
+Commit #199 | Meme: Real programmers count from 0.
