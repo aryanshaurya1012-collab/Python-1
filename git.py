@@ -1727,3 +1727,4 @@ Commit #725 | Meme: Programming is 10% writing code and 90% understanding why it
 Commit #726 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #727 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #728 | Meme: Real programmers count from 0.
+Commit #729 | Meme: In case of fire: git commit, git push, leave building.
