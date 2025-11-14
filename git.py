@@ -1397,3 +1397,4 @@ Commit #395 | Meme: 99 little bugs in the code. Take one down, patch it around. 
 Commit #396 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #397 | Meme: To understand recursion, you must first understand recursion.
 Commit #398 | Meme: Real programmers count from 0.
+Commit #399 | Meme: In case of fire: git commit, git push, leave building.
