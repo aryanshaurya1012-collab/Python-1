@@ -1319,3 +1319,4 @@ Commit #317 | Meme: In case of fire: git commit, git push, leave building.
 Commit #318 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #319 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #320 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #321 | Meme: Real programmers count from 0.
