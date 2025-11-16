@@ -1234,3 +1234,4 @@ Commit #232 | Meme: There's no place like 127.0.0.1
 Commit #233 | Meme: Real programmers count from 0.
 Commit #234 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #235 | Meme: To understand recursion, you must first understand recursion.
+Commit #236 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
