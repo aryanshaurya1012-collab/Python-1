@@ -1854,3 +1854,4 @@ Commit #852 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #853 | Meme: In case of fire: git commit, git push, leave building.
 Commit #854 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #855 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #856 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
