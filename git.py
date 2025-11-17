@@ -1548,3 +1548,4 @@ Commit #546 | Meme: It's not a bug, it's an undocumented feature.
 Commit #547 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #548 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #549 | Meme: Real programmers count from 0.
+Commit #550 | Meme: Why do Java developers wear glasses? Because they don't C#.
