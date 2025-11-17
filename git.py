@@ -1528,3 +1528,4 @@ Commit #526 | Meme: There are 10 types of people: those who understand binary, a
 Commit #527 | Meme: Deleting code is better than writing code.
 Commit #528 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #529 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
+Commit #530 | Meme: To understand recursion, you must first understand recursion.
