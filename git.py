@@ -1675,3 +1675,4 @@ Commit #673 | Meme: Deleting code is better than writing code.
 Commit #674 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #675 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #676 | Meme: To understand recursion, you must first understand recursion.
+Commit #677 | Meme: Real programmers count from 0.
