@@ -1785,3 +1785,4 @@ Commit #783 | Meme: Programming is 10% writing code and 90% understanding why it
 Commit #784 | Meme: Real programmers count from 0.
 Commit #785 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #786 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
+Commit #787 | Meme: There are 10 types of people: those who understand binary, and those who don't.
