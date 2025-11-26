@@ -1172,3 +1172,4 @@ Commit #170 | Meme: In case of fire: git commit, git push, leave building.
 Commit #171 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #172 | Meme: Deleting code is better than writing code.
 Commit #173 | Meme: Hide and seek champion since 1958: ';' in C/C++
+Commit #174 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
