@@ -1559,3 +1559,4 @@ Commit #557 | Meme: Programming is 10% writing code and 90% understanding why it
 Commit #558 | Meme: To understand recursion, you must first understand recursion.
 Commit #559 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #560 | Meme: Real programmers count from 0.
+Commit #561 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
