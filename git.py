@@ -1705,3 +1705,4 @@ Commit #703 | Meme: A SQL query walks into a bar, walks up to two tables and ask
 Commit #704 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #705 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #706 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
+Commit #707 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
