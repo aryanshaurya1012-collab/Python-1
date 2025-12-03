@@ -1625,3 +1625,4 @@ Commit #623 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #624 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #625 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #626 | Meme: To understand recursion, you must first understand recursion.
+Commit #627 | Meme: It's not a bug, it's an undocumented feature.
