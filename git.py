@@ -1771,3 +1771,4 @@ Commit #769 | Meme: Programming is 10% writing code and 90% understanding why it
 Commit #770 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #771 | Meme: Deleting code is better than writing code.
 Commit #772 | Meme: In case of fire: git commit, git push, leave building.
+Commit #773 | Meme: Why do Java developers wear glasses? Because they don't C#.
