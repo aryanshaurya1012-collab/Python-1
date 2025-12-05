@@ -1840,3 +1840,4 @@ Commit #838 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #839 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #840 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #841 | Meme: It's not a bug, it's an undocumented feature.
+Commit #842 | Meme: Hide and seek champion since 1958: ';' in C/C++
