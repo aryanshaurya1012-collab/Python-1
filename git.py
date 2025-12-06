@@ -1399,3 +1399,4 @@ Commit #397 | Meme: To understand recursion, you must first understand recursion
 Commit #398 | Meme: Real programmers count from 0.
 Commit #399 | Meme: In case of fire: git commit, git push, leave building.
 Commit #400 | Meme: In case of fire: git commit, git push, leave building.
+Commit #401 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
