@@ -1671,3 +1671,4 @@ Commit #669 | Meme: Deleting code is better than writing code.
 Commit #670 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #671 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #672 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #673 | Meme: Deleting code is better than writing code.
