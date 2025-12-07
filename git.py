@@ -1694,3 +1694,4 @@ Commit #692 | Meme: My code doesn't work, I have no idea why. My code works, I h
 Commit #693 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #694 | Meme: Deleting code is better than writing code.
 Commit #695 | Meme: Works on my machine! ¯\_(ツ)_/¯
+Commit #696 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
