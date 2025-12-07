@@ -1656,3 +1656,4 @@ Commit #654 | Meme: 99 little bugs in the code. Take one down, patch it around. 
 Commit #655 | Meme: To understand recursion, you must first understand recursion.
 Commit #656 | Meme: To understand recursion, you must first understand recursion.
 Commit #657 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
+Commit #658 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
