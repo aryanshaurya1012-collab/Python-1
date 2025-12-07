@@ -1947,3 +1947,4 @@ Commit #945 | Meme: It's not a bug, it's an undocumented feature.
 Commit #946 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #947 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #948 | Meme: In case of fire: git commit, git push, leave building.
+Commit #949 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
