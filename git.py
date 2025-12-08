@@ -1721,3 +1721,4 @@ Commit #719 | Meme: 99 little bugs in the code. Take one down, patch it around. 
 Commit #720 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #721 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #722 | Meme: There are 10 types of people: those who understand binary, and those who don't.
+Commit #723 | Meme: Real programmers count from 0.
