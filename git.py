@@ -1176,3 +1176,4 @@ Commit #174 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #175 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #176 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #177 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #178 | Meme: It's not a bug, it's an undocumented feature.
