@@ -1798,3 +1798,4 @@ Commit #796 | Meme: Deleting code is better than writing code.
 Commit #797 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #798 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #799 | Meme: Works on my machine! ¯\_(ツ)_/¯
+Commit #800 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
