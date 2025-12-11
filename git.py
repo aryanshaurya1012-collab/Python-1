@@ -1908,3 +1908,4 @@ Commit #906 | Meme: It's not a bug, it's an undocumented feature.
 Commit #907 | Meme: It's not a bug, it's an undocumented feature.
 Commit #908 | Meme: To understand recursion, you must first understand recursion.
 Commit #909 | Meme: To understand recursion, you must first understand recursion.
+Commit #910 | Meme: There are 10 types of people: those who understand binary, and those who don't.
