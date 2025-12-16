@@ -1636,3 +1636,4 @@ Commit #634 | Meme: Software and cathedrals are much the same – first we build
 Commit #635 | Meme: To understand recursion, you must first understand recursion.
 Commit #636 | Meme: To understand recursion, you must first understand recursion.
 Commit #637 | Meme: To understand recursion, you must first understand recursion.
+Commit #638 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
