@@ -1585,3 +1585,4 @@ Commit #583 | Meme: It's not a bug, it's an undocumented feature.
 Commit #584 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #585 | Meme: Real programmers count from 0.
 Commit #586 | Meme: Real programmers count from 0.
+Commit #587 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
