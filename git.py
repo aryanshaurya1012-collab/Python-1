@@ -1147,3 +1147,4 @@ Commit #145 | Meme: Programming is 10% writing code and 90% understanding why it
 Commit #146 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #147 | Meme: To understand recursion, you must first understand recursion.
 Commit #148 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
+Commit #149 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
