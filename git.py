@@ -1331,3 +1331,4 @@ Commit #329 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #330 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #331 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #332 | Meme: It's not a bug, it's an undocumented feature.
+Commit #333 | Meme: Deleting code is better than writing code.
