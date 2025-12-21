@@ -1110,3 +1110,4 @@ Commit #108 | Meme: Deleting code is better than writing code.
 Commit #109 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #110 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #111 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #112 | Meme: There are 10 types of people: those who understand binary, and those who don't.
