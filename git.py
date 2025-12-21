@@ -1231,3 +1231,4 @@ Commit #229 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #230 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #231 | Meme: In case of fire: git commit, git push, leave building.
 Commit #232 | Meme: There's no place like 127.0.0.1
+Commit #233 | Meme: Real programmers count from 0.
