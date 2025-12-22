@@ -1593,3 +1593,4 @@ Commit #591 | Meme: Software and cathedrals are much the same – first we build
 Commit #592 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #593 | Meme: In case of fire: git commit, git push, leave building.
 Commit #594 | Meme: Real programmers count from 0.
+Commit #595 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
