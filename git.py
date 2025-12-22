@@ -1891,3 +1891,4 @@ Commit #889 | Meme: Programming is 10% writing code and 90% understanding why it
 Commit #890 | Meme: There's no place like 127.0.0.1
 Commit #891 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #892 | Meme: Deleting code is better than writing code.
+Commit #893 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
