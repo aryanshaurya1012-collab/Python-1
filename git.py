@@ -1859,3 +1859,4 @@ Commit #857 | Meme: Software and cathedrals are much the same – first we build
 Commit #858 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #859 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #860 | Meme: Real programmers count from 0.
+Commit #861 | Meme: It's not a bug, it's an undocumented feature.
