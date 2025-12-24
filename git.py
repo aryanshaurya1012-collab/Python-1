@@ -1818,3 +1818,4 @@ Commit #816 | Meme: Software and cathedrals are much the same – first we build
 Commit #817 | Meme: Real programmers count from 0.
 Commit #818 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #819 | Meme: It's not a bug, it's an undocumented feature.
+Commit #820 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
