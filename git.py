@@ -1755,3 +1755,4 @@ Commit #753 | Meme: In case of fire: git commit, git push, leave building.
 Commit #754 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #755 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #756 | Meme: Works on my machine! ¯\_(ツ)_/¯
+Commit #757 | Meme: Why do Java developers wear glasses? Because they don't C#.
