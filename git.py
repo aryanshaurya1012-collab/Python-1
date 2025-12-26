@@ -1617,3 +1617,4 @@ Commit #615 | Meme: Software and cathedrals are much the same – first we build
 Commit #616 | Meme: To understand recursion, you must first understand recursion.
 Commit #617 | Meme: To understand recursion, you must first understand recursion.
 Commit #618 | Meme: There's no place like 127.0.0.1
+Commit #619 | Meme: Why do Java developers wear glasses? Because they don't C#.
