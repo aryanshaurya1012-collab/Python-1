@@ -1191,3 +1191,4 @@ Commit #189 | Meme: It's not a bug, it's an undocumented feature.
 Commit #190 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #191 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #192 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
+Commit #193 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
