@@ -1209,3 +1209,4 @@ Commit #207 | Meme: There are 10 types of people: those who understand binary, a
 Commit #208 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #209 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #210 | Meme: To understand recursion, you must first understand recursion.
+Commit #211 | Meme: Real programmers count from 0.
