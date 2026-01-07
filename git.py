@@ -2830,3 +2830,4 @@ Commit #828 | Meme: My code doesn't work, I have no idea why. My code works, I h
 Commit #829 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #830 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #831 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
+Commit #832 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
