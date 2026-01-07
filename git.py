@@ -2117,3 +2117,4 @@ Commit #115 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #116 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #117 | Meme: In case of fire: git commit, git push, leave building.
 Commit #118 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
+Commit #119 | Meme: It's not a bug, it's an undocumented feature.
