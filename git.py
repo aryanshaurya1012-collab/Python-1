@@ -2504,3 +2504,4 @@ Commit #502 | Meme: Software and cathedrals are much the same – first we build
 Commit #503 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #504 | Meme: To understand recursion, you must first understand recursion.
 Commit #505 | Meme: Hide and seek champion since 1958: ';' in C/C++
+Commit #506 | Meme: There are 10 types of people: those who understand binary, and those who don't.
