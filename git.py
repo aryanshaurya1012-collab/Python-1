@@ -2723,3 +2723,4 @@ Commit #721 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #722 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #723 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #724 | Meme: There's no place like 127.0.0.1
+Commit #725 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
