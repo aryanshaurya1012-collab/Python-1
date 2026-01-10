@@ -2191,3 +2191,4 @@ Commit #189 | Meme: Programming is 10% writing code and 90% understanding why it
 Commit #190 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #191 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #192 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #193 | Meme: It's not a bug, it's an undocumented feature.
