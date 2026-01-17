@@ -2507,3 +2507,4 @@ Commit #505 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #506 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #507 | Meme: To understand recursion, you must first understand recursion.
 Commit #508 | Meme: Works on my machine! ¯\_(ツ)_/¯
+Commit #509 | Meme: There's no place like 127.0.0.1
