@@ -2188,3 +2188,4 @@ Commit #186 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #187 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #188 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #189 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
+Commit #190 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
