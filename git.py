@@ -2597,3 +2597,4 @@ Commit #595 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #596 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #597 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #598 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #599 | Meme: Why do Java developers wear glasses? Because they don't C#.
