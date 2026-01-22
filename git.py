@@ -2360,3 +2360,4 @@ Commit #358 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #359 | Meme: To understand recursion, you must first understand recursion.
 Commit #360 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #361 | Meme: There's no place like 127.0.0.1
+Commit #362 | Meme: Real programmers count from 0.
