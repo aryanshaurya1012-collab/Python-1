@@ -2892,3 +2892,4 @@ Commit #890 | Meme: There are 10 types of people: those who understand binary, a
 Commit #891 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #892 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #893 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
+Commit #894 | Meme: It's not a bug, it's an undocumented feature.
