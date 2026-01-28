@@ -2023,3 +2023,4 @@ Commit #21 | Meme: In case of fire: git commit, git push, leave building.
 Commit #22 | Meme: In case of fire: git commit, git push, leave building.
 Commit #23 | Meme: To understand recursion, you must first understand recursion.
 Commit #24 | Meme: In case of fire: git commit, git push, leave building.
+Commit #25 | Meme: Hide and seek champion since 1958: ';' in C/C++
