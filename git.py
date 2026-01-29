@@ -2040,3 +2040,4 @@ Commit #38 | Meme: There's no place like 127.0.0.1
 Commit #39 | Meme: There's no place like 127.0.0.1
 Commit #40 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #41 | Meme: Hide and seek champion since 1958: ';' in C/C++
+Commit #42 | Meme: To understand recursion, you must first understand recursion.
