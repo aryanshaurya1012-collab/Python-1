@@ -2559,3 +2559,4 @@ Commit #557 | Meme: A SQL query walks into a bar, walks up to two tables and ask
 Commit #558 | Meme: In case of fire: git commit, git push, leave building.
 Commit #559 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #560 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #561 | Meme: There's no place like 127.0.0.1
