@@ -2353,3 +2353,4 @@ Commit #351 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #352 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #353 | Meme: To understand recursion, you must first understand recursion.
 Commit #354 | Meme: There are 10 types of people: those who understand binary, and those who don't.
+Commit #355 | Meme: Deleting code is better than writing code.
