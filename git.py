@@ -2770,3 +2770,4 @@ Commit #768 | Meme: There are 10 types of people: those who understand binary, a
 Commit #769 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #770 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #771 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #772 | Meme: Why do Java developers wear glasses? Because they don't C#.
