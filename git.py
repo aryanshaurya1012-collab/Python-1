@@ -2181,3 +2181,4 @@ Commit #179 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #180 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #181 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #182 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #183 | Meme: Real programmers count from 0.
