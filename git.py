@@ -2955,3 +2955,4 @@ Commit #953 | Meme: Programming is 10% writing code and 90% understanding why it
 Commit #954 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #955 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #956 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
+Commit #957 | Meme: Works on my machine! ¯\_(ツ)_/¯
