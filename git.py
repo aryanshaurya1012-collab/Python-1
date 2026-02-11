@@ -2546,3 +2546,4 @@ Commit #544 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #545 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #546 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #547 | Meme: In case of fire: git commit, git push, leave building.
+Commit #548 | Meme: Deleting code is better than writing code.
