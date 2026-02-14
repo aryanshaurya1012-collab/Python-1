@@ -2094,3 +2094,4 @@ Commit #92 | Meme: My code doesn't work, I have no idea why. My code works, I ha
 Commit #93 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #94 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #95 | Meme: Deleting code is better than writing code.
+Commit #96 | Meme: Deleting code is better than writing code.
