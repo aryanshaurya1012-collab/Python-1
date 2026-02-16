@@ -2988,3 +2988,4 @@ Commit #986 | Meme: Software and cathedrals are much the same – first we build
 Commit #987 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #988 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #989 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
+Commit #990 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
