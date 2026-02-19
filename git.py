@@ -2251,3 +2251,4 @@ Commit #249 | Meme: 99 little bugs in the code. Take one down, patch it around. 
 Commit #250 | Meme: Deleting code is better than writing code.
 Commit #251 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #252 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
+Commit #253 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
