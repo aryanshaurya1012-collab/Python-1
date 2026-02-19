@@ -2379,3 +2379,4 @@ Commit #377 | Meme: There are 10 types of people: those who understand binary, a
 Commit #378 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #379 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #380 | Meme: Deleting code is better than writing code.
+Commit #381 | Meme: To understand recursion, you must first understand recursion.
