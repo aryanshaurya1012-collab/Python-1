@@ -2521,3 +2521,4 @@ Commit #519 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #520 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #521 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #522 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #523 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
