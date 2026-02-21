@@ -2964,3 +2964,4 @@ Commit #962 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #963 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #964 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #965 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
+Commit #966 | Meme: It's not a bug, it's an undocumented feature.
