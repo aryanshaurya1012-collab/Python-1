@@ -2009,3 +2009,4 @@ Commit #7 | Meme: Deleting code is better than writing code.
 Commit #8 | Meme: Real programmers count from 0.
 Commit #9 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #10 | Meme: Real programmers count from 0.
+Commit #11 | Meme: In case of fire: git commit, git push, leave building.
