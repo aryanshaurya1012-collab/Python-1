@@ -2106,3 +2106,4 @@ Commit #104 | Meme: My code doesn't work, I have no idea why. My code works, I h
 Commit #105 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #106 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #107 | Meme: Real programmers count from 0.
+Commit #108 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
