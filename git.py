@@ -2573,3 +2573,4 @@ Commit #571 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #572 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #573 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #574 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
+Commit #575 | Meme: In case of fire: git commit, git push, leave building.
