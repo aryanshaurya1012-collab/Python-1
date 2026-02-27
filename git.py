@@ -2744,3 +2744,4 @@ Commit #742 | Meme: Real programmers count from 0.
 Commit #743 | Meme: Deleting code is better than writing code.
 Commit #744 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #745 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #746 | Meme: Real programmers count from 0.
