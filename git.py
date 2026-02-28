@@ -2249,3 +2249,4 @@ Commit #247 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #248 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #249 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #250 | Meme: Deleting code is better than writing code.
+Commit #251 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
