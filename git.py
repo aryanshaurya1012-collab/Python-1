@@ -2318,3 +2318,4 @@ Commit #316 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #317 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #318 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #319 | Meme: Deleting code is better than writing code.
+Commit #320 | Meme: To understand recursion, you must first understand recursion.
