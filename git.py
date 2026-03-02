@@ -2389,3 +2389,4 @@ Commit #387 | Meme: Software and cathedrals are much the same – first we build
 Commit #388 | Meme: It's not a bug, it's an undocumented feature.
 Commit #389 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #390 | Meme: Real programmers count from 0.
+Commit #391 | Meme: In case of fire: git commit, git push, leave building.
