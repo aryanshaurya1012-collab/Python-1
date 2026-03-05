@@ -2864,3 +2864,4 @@ Commit #862 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #863 | Meme: Deleting code is better than writing code.
 Commit #864 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #865 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #866 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
