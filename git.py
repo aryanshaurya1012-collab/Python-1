@@ -2149,3 +2149,4 @@ Commit #147 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #148 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #149 | Meme: To understand recursion, you must first understand recursion.
 Commit #150 | Meme: Hide and seek champion since 1958: ';' in C/C++
+Commit #151 | Meme: Real programmers count from 0.
