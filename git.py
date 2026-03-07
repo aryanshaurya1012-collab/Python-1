@@ -2982,3 +2982,4 @@ Commit #980 | Meme: A SQL query walks into a bar, walks up to two tables and ask
 Commit #981 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #982 | Meme: To understand recursion, you must first understand recursion.
 Commit #983 | Meme: There are 10 types of people: those who understand binary, and those who don't.
+Commit #984 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
