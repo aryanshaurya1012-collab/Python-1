@@ -2663,3 +2663,4 @@ Commit #661 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #662 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #663 | Meme: It's not a bug, it's an undocumented feature.
 Commit #664 | Meme: To understand recursion, you must first understand recursion.
+Commit #665 | Meme: Real programmers count from 0.
