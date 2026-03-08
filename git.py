@@ -2392,3 +2392,4 @@ Commit #390 | Meme: Real programmers count from 0.
 Commit #391 | Meme: In case of fire: git commit, git push, leave building.
 Commit #392 | Meme: Deleting code is better than writing code.
 Commit #393 | Meme: Deleting code is better than writing code.
+Commit #394 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
