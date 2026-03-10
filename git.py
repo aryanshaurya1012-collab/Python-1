@@ -2612,3 +2612,4 @@ Commit #610 | Meme: There are 10 types of people: those who understand binary, a
 Commit #611 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #612 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #613 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #614 | Meme: To understand recursion, you must first understand recursion.
