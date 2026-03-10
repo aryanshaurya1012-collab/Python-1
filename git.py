@@ -2351,3 +2351,4 @@ Commit #349 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #350 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #351 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #352 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #353 | Meme: To understand recursion, you must first understand recursion.
