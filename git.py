@@ -2627,3 +2627,4 @@ Commit #625 | Meme: A SQL query walks into a bar, walks up to two tables and ask
 Commit #626 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #627 | Meme: In case of fire: git commit, git push, leave building.
 Commit #628 | Meme: It's not a bug, it's an undocumented feature.
+Commit #629 | Meme: Real programmers count from 0.
