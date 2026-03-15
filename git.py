@@ -2640,3 +2640,4 @@ Commit #638 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #639 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #640 | Meme: Real programmers count from 0.
 Commit #641 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
+Commit #642 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
