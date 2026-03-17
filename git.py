@@ -2823,3 +2823,4 @@ Commit #821 | Meme: Programming is 10% writing code and 90% understanding why it
 Commit #822 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #823 | Meme: To understand recursion, you must first understand recursion.
 Commit #824 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #825 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
