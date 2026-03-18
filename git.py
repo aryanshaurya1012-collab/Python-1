@@ -2498,3 +2498,4 @@ Commit #496 | Meme: There's no place like 127.0.0.1
 Commit #497 | Meme: To understand recursion, you must first understand recursion.
 Commit #498 | Meme: To understand recursion, you must first understand recursion.
 Commit #499 | Meme: There are 10 types of people: those who understand binary, and those who don't.
+Commit #500 | Meme: There are 10 types of people: those who understand binary, and those who don't.
