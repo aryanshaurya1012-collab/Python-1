@@ -2809,3 +2809,4 @@ Commit #807 | Meme: To understand recursion, you must first understand recursion
 Commit #808 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #809 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #810 | Meme: Hide and seek champion since 1958: ';' in C/C++
+Commit #811 | Meme: In case of fire: git commit, git push, leave building.
