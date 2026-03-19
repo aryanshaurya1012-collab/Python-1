@@ -2384,3 +2384,4 @@ Commit #382 | Meme: Programming is 10% writing code and 90% understanding why it
 Commit #383 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #384 | Meme: There's no place like 127.0.0.1
 Commit #385 | Meme: Works on my machine! ¯\_(ツ)_/¯
+Commit #386 | Meme: In case of fire: git commit, git push, leave building.
