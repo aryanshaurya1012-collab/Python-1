@@ -2286,3 +2286,4 @@ Commit #284 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #285 | Meme: There's no place like 127.0.0.1
 Commit #286 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #287 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
+Commit #288 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
