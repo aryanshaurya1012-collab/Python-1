@@ -2888,3 +2888,4 @@ Commit #886 | Meme: Software and cathedrals are much the same – first we build
 Commit #887 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #888 | Meme: Deleting code is better than writing code.
 Commit #889 | Meme: Deleting code is better than writing code.
+Commit #890 | Meme: There are 10 types of people: those who understand binary, and those who don't.
