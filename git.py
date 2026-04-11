@@ -2261,3 +2261,4 @@ Commit #259 | Meme: There are 10 types of people: those who understand binary, a
 Commit #260 | Meme: In case of fire: git commit, git push, leave building.
 Commit #261 | Meme: In case of fire: git commit, git push, leave building.
 Commit #262 | Meme: It's not a bug, it's an undocumented feature.
+Commit #263 | Meme: To understand recursion, you must first understand recursion.
