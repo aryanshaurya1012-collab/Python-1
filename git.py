@@ -2998,3 +2998,4 @@ Commit #996 | Meme: To understand recursion, you must first understand recursion
 Commit #997 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #998 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #999 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
+Commit #1000 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
