@@ -2701,3 +2701,4 @@ Commit #699 | Meme: My code doesn't work, I have no idea why. My code works, I h
 Commit #700 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #701 | Meme: To understand recursion, you must first understand recursion.
 Commit #702 | Meme: There are 10 types of people: those who understand binary, and those who don't.
+Commit #703 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
