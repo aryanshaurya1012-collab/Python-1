@@ -2328,3 +2328,4 @@ Commit #326 | Meme: A SQL query walks into a bar, walks up to two tables and ask
 Commit #327 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #328 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #329 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
+Commit #330 | Meme: It's not a bug, it's an undocumented feature.
