@@ -2874,3 +2874,4 @@ Commit #872 | Meme: Software and cathedrals are much the same – first we build
 Commit #873 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #874 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #875 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #876 | Meme: Real programmers count from 0.
