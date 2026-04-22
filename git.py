@@ -2307,3 +2307,4 @@ Commit #305 | Meme: There are 10 types of people: those who understand binary, a
 Commit #306 | Meme: In case of fire: git commit, git push, leave building.
 Commit #307 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #308 | Meme: Real programmers count from 0.
+Commit #309 | Meme: There's no place like 127.0.0.1
