@@ -2510,3 +2510,4 @@ Commit #508 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #509 | Meme: There's no place like 127.0.0.1
 Commit #510 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #511 | Meme: In case of fire: git commit, git push, leave building.
+Commit #512 | Meme: Real programmers count from 0.
