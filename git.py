@@ -2584,3 +2584,4 @@ Commit #582 | Meme: There's no place like 127.0.0.1
 Commit #583 | Meme: Deleting code is better than writing code.
 Commit #584 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #585 | Meme: There are 10 types of people: those who understand binary, and those who don't.
+Commit #586 | Meme: Deleting code is better than writing code.
