@@ -2016,3 +2016,4 @@ Commit #14 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #15 | Meme: To understand recursion, you must first understand recursion.
 Commit #16 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #17 | Meme: Works on my machine! ¯\_(ツ)_/¯
+Commit #18 | Meme: Deleting code is better than writing code.
