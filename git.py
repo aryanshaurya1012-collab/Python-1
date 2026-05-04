@@ -2196,3 +2196,4 @@ Commit #194 | Meme: There are 10 types of people: those who understand binary, a
 Commit #195 | Meme: In case of fire: git commit, git push, leave building.
 Commit #196 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #197 | Meme: To understand recursion, you must first understand recursion.
+Commit #198 | Meme: Deleting code is better than writing code.
