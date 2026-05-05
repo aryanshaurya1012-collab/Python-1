@@ -2010,3 +2010,4 @@ Commit #8 | Meme: Real programmers count from 0.
 Commit #9 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #10 | Meme: Real programmers count from 0.
 Commit #11 | Meme: In case of fire: git commit, git push, leave building.
+Commit #12 | Meme: Why do Java developers wear glasses? Because they don't C#.
