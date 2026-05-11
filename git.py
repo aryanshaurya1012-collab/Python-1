@@ -2198,3 +2198,4 @@ Commit #196 | Meme: 99 little bugs in the code. Take one down, patch it around. 
 Commit #197 | Meme: To understand recursion, you must first understand recursion.
 Commit #198 | Meme: Deleting code is better than writing code.
 Commit #199 | Meme: Real programmers count from 0.
+Commit #200 | Meme: Deleting code is better than writing code.
