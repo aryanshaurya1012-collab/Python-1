@@ -2866,3 +2866,4 @@ Commit #864 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #865 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #866 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #867 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #868 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
