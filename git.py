@@ -2008,3 +2008,4 @@ Commit #6 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers.
 Commit #7 | Meme: Deleting code is better than writing code.
 Commit #8 | Meme: Real programmers count from 0.
 Commit #9 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #10 | Meme: Real programmers count from 0.
