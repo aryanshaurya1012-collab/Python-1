@@ -2446,3 +2446,4 @@ Commit #444 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #445 | Meme: It's not a bug, it's an undocumented feature.
 Commit #446 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #447 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #448 | Meme: There are 10 types of people: those who understand binary, and those who don't.
