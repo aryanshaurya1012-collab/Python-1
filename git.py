@@ -2220,3 +2220,4 @@ Commit #218 | Meme: It's not a bug, it's an undocumented feature.
 Commit #219 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #220 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #221 | Meme: To understand recursion, you must first understand recursion.
+Commit #222 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
