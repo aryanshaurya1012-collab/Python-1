@@ -2270,3 +2270,4 @@ Commit #268 | Meme: There's no place like 127.0.0.1
 Commit #269 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #270 | Meme: There's no place like 127.0.0.1
 Commit #271 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
+Commit #272 | Meme: In case of fire: git commit, git push, leave building.
