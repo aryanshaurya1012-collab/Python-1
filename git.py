@@ -2925,3 +2925,4 @@ Commit #923 | Meme: There's no place like 127.0.0.1
 Commit #924 | Meme: It's not a bug, it's an undocumented feature.
 Commit #925 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #926 | Meme: Hide and seek champion since 1958: ';' in C/C++
+Commit #927 | Meme: Real programmers count from 0.
