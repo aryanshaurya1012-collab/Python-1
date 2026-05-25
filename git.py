@@ -2804,3 +2804,4 @@ Commit #802 | Meme: My code doesn't work, I have no idea why. My code works, I h
 Commit #803 | Meme: In case of fire: git commit, git push, leave building.
 Commit #804 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #805 | Meme: In case of fire: git commit, git push, leave building.
+Commit #806 | Meme: Why do Java developers wear glasses? Because they don't C#.
