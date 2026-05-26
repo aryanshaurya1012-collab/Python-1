@@ -2513,3 +2513,4 @@ Commit #511 | Meme: In case of fire: git commit, git push, leave building.
 Commit #512 | Meme: Real programmers count from 0.
 Commit #513 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #514 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #515 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
