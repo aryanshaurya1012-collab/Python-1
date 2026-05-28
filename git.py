@@ -2694,3 +2694,4 @@ Commit #692 | Meme: A SQL query walks into a bar, walks up to two tables and ask
 Commit #693 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #694 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #695 | Meme: Deleting code is better than writing code.
+Commit #696 | Meme: There are 10 types of people: those who understand binary, and those who don't.
