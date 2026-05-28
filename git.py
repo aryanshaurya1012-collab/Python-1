@@ -2871,3 +2871,4 @@ Commit #869 | Meme: It's not a bug, it's an undocumented feature.
 Commit #870 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #871 | Meme: Real programmers count from 0.
 Commit #872 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
+Commit #873 | Meme: There are 10 types of people: those who understand binary, and those who don't.
