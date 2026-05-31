@@ -2081,3 +2081,4 @@ Commit #79 | Meme: In case of fire: git commit, git push, leave building.
 Commit #80 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #81 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #82 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #83 | Meme: Hide and seek champion since 1958: ';' in C/C++
