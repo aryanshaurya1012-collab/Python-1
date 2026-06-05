@@ -2123,3 +2123,4 @@ Commit #121 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #122 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #123 | Meme: In case of fire: git commit, git push, leave building.
 Commit #124 | Meme: Hide and seek champion since 1958: ';' in C/C++
+Commit #125 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
