@@ -2568,3 +2568,4 @@ Commit #566 | Meme: My code doesn't work, I have no idea why. My code works, I h
 Commit #567 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #568 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #569 | Meme: It's not a bug, it's an undocumented feature.
+Commit #570 | Meme: There's no place like 127.0.0.1
