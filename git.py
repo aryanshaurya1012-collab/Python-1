@@ -2393,3 +2393,4 @@ Commit #391 | Meme: In case of fire: git commit, git push, leave building.
 Commit #392 | Meme: Deleting code is better than writing code.
 Commit #393 | Meme: Deleting code is better than writing code.
 Commit #394 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
+Commit #395 | Meme: Why do Java developers wear glasses? Because they don't C#.
