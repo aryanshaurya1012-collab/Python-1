@@ -2227,3 +2227,4 @@ Commit #225 | Meme: 99 little bugs in the code. Take one down, patch it around. 
 Commit #226 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #227 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #228 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
+Commit #229 | Meme: Deleting code is better than writing code.
