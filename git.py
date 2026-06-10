@@ -2564,3 +2564,4 @@ Commit #562 | Meme: Software and cathedrals are much the same – first we build
 Commit #563 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #564 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #565 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #566 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
