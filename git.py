@@ -2531,3 +2531,4 @@ Commit #529 | Meme: My code doesn't work, I have no idea why. My code works, I h
 Commit #530 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #531 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #532 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
+Commit #533 | Meme: Real programmers count from 0.
