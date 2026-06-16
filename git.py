@@ -2667,3 +2667,4 @@ Commit #665 | Meme: Real programmers count from 0.
 Commit #666 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #667 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #668 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
+Commit #669 | Meme: In case of fire: git commit, git push, leave building.
