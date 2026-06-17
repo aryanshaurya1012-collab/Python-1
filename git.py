@@ -2018,3 +2018,4 @@ Commit #16 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #17 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #18 | Meme: Deleting code is better than writing code.
 Commit #19 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #20 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
