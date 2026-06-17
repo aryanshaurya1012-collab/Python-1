@@ -2711,3 +2711,4 @@ Commit #709 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #710 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #711 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #712 | Meme: Deleting code is better than writing code.
+Commit #713 | Meme: To understand recursion, you must first understand recursion.
