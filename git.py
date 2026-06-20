@@ -2598,3 +2598,4 @@ Commit #596 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #597 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #598 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #599 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #600 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
