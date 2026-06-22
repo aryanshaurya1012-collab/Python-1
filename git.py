@@ -2031,3 +2031,4 @@ Commit #29 | Meme: Software and cathedrals are much the same – first we build 
 Commit #30 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #31 | Meme: Real programmers count from 0.
 Commit #32 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #33 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
