@@ -2114,3 +2114,4 @@ Commit #112 | Meme: Real programmers count from 0.
 Commit #113 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #114 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #115 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #116 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
