@@ -2690,3 +2690,4 @@ Commit #688 | Meme: Deleting code is better than writing code.
 Commit #689 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #690 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #691 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
+Commit #692 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
