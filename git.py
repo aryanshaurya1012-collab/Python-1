@@ -2131,3 +2131,4 @@ Commit #129 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #130 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #131 | Meme: To understand recursion, you must first understand recursion.
 Commit #132 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
+Commit #133 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
