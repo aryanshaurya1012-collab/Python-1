@@ -2193,3 +2193,4 @@ Commit #191 | Meme: Programming is 10% writing code and 90% understanding why it
 Commit #192 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #193 | Meme: It's not a bug, it's an undocumented feature.
 Commit #194 | Meme: There are 10 types of people: those who understand binary, and those who don't.
+Commit #195 | Meme: In case of fire: git commit, git push, leave building.
