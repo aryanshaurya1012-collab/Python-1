@@ -2483,3 +2483,4 @@ Commit #481 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #482 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #483 | Meme: To understand recursion, you must first understand recursion.
 Commit #484 | Meme: Deleting code is better than writing code.
+Commit #485 | Meme: In case of fire: git commit, git push, leave building.
