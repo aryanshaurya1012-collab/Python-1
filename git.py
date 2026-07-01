@@ -2000,3 +2000,4 @@ Commit #998 | Meme: There are 10 types of people: those who understand binary, a
 Commit #999 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #1000 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #1 | Meme: Real programmers count from 0.
+Commit #2 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
