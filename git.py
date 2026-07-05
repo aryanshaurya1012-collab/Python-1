@@ -201,3 +201,4 @@ Commit #199 | Meme: Real programmers count from 0.
 Commit #200 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #201 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #202 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
+Commit #203 | Meme: Why do Java developers wear glasses? Because they don't C#.
