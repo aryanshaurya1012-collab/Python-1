@@ -673,3 +673,4 @@ Commit #671 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #672 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #673 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #674 | Meme: Works on my machine! ¯\_(ツ)_/¯
+Commit #675 | Meme: Deleting code is better than writing code.
