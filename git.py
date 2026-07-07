@@ -87,3 +87,4 @@ Commit #85 | Meme: In case of fire: git commit, git push, leave building.
 Commit #86 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #87 | Meme: Real programmers count from 0.
 Commit #88 | Meme: Deleting code is better than writing code.
+Commit #89 | Meme: In case of fire: git commit, git push, leave building.
