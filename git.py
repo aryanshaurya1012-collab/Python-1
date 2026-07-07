@@ -608,3 +608,4 @@ Commit #606 | Meme: Software and cathedrals are much the same – first we build
 Commit #607 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #608 | Meme: Deleting code is better than writing code.
 Commit #609 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
+Commit #610 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
