@@ -7,3 +7,4 @@ Commit #5 | Meme: There are 10 types of people: those who understand binary, and
 Commit #6 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #7 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #8 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #9 | Meme: Real programmers count from 0.
