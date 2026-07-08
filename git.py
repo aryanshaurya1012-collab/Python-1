@@ -60,3 +60,4 @@ Commit #58 | Meme: Software and cathedrals are much the same – first we build 
 Commit #59 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #60 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #61 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
+Commit #62 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
