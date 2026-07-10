@@ -381,3 +381,4 @@ Commit #379 | Meme: Software and cathedrals are much the same – first we build
 Commit #380 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #381 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #382 | Meme: Works on my machine! ¯\_(ツ)_/¯
+Commit #383 | Meme: Hide and seek champion since 1958: ';' in C/C++
