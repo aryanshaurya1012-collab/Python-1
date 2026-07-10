@@ -400,3 +400,4 @@ Commit #398 | Meme: Real programmers count from 0.
 Commit #399 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #400 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #401 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
+Commit #402 | Meme: Deleting code is better than writing code.
