@@ -177,3 +177,4 @@ Commit #175 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #176 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #177 | Meme: Real programmers count from 0.
 Commit #178 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #179 | Meme: Deleting code is better than writing code.
