@@ -830,3 +830,4 @@ Commit #828 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #829 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #830 | Meme: Real programmers count from 0.
 Commit #831 | Meme: Hide and seek champion since 1958: ';' in C/C++
+Commit #832 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
