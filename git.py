@@ -16,3 +16,4 @@ Commit #14 | Meme: There's no place like 127.0.0.1
 Commit #15 | Meme: In case of fire: git commit, git push, leave building.
 Commit #16 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #17 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #18 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
