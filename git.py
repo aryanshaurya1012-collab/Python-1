@@ -794,3 +794,4 @@ Commit #792 | Meme: It's not a bug, it's an undocumented feature.
 Commit #793 | Meme: In case of fire: git commit, git push, leave building.
 Commit #794 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #795 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
+Commit #796 | Meme: To understand recursion, you must first understand recursion.
