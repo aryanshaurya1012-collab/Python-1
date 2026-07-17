@@ -838,3 +838,4 @@ Commit #836 | Meme: Real programmers count from 0.
 Commit #837 | Meme: Deleting code is better than writing code.
 Commit #838 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #839 | Meme: Real programmers count from 0.
+Commit #840 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
