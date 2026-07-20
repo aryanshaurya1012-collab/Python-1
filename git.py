@@ -991,3 +991,4 @@ Commit #989 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #990 | Meme: In case of fire: git commit, git push, leave building.
 Commit #991 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #992 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
+Commit #993 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
