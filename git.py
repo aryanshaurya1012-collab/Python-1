@@ -286,3 +286,4 @@ Commit #284 | Meme: Software and cathedrals are much the same – first we build
 Commit #285 | Meme: There's no place like 127.0.0.1
 Commit #286 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #287 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
+Commit #288 | Meme: Works on my machine! ¯\_(ツ)_/¯
