@@ -622,3 +622,4 @@ Commit #620 | Meme: 99 little bugs in the code. Take one down, patch it around. 
 Commit #621 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #622 | Meme: It's not a bug, it's an undocumented feature.
 Commit #623 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
+Commit #624 | Meme: Hide and seek champion since 1958: ';' in C/C++
