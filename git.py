@@ -815,3 +815,4 @@ Commit #813 | Meme: 99 little bugs in the code. Take one down, patch it around. 
 Commit #814 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #815 | Meme: Real programmers count from 0.
 Commit #816 | Meme: Real programmers count from 0.
+Commit #817 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
