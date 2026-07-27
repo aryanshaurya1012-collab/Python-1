@@ -935,3 +935,4 @@ Commit #933 | Meme: It's not a bug, it's an undocumented feature.
 Commit #934 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #935 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #936 | Meme: It's not a bug, it's an undocumented feature.
+Commit #937 | Meme: Deleting code is better than writing code.
