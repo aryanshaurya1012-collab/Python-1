@@ -346,3 +346,4 @@ Commit #344 | Meme: Programming is 10% writing code and 90% understanding why it
 Commit #345 | Meme: It's not a bug, it's an undocumented feature.
 Commit #346 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #347 | Meme: It's not a bug, it's an undocumented feature.
+Commit #348 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
