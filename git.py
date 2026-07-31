@@ -246,3 +246,4 @@ Commit #244 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #245 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #246 | Meme: Deleting code is better than writing code.
 Commit #247 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
+Commit #248 | Meme: It's not a bug, it's an undocumented feature.
