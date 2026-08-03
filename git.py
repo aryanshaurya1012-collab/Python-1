@@ -59,3 +59,4 @@ Commit #57 | Meme: There are 10 types of people: those who understand binary, an
 Commit #58 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #59 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #60 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #61 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
