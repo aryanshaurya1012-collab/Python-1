@@ -745,3 +745,4 @@ Commit #743 | Meme: A SQL query walks into a bar, walks up to two tables and ask
 Commit #744 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #745 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #746 | Meme: To understand recursion, you must first understand recursion.
+Commit #747 | Meme: Deleting code is better than writing code.
