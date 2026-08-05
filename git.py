@@ -156,3 +156,4 @@ Commit #154 | Meme: A SQL query walks into a bar, walks up to two tables and ask
 Commit #155 | Meme: Real programmers count from 0.
 Commit #156 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #157 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
+Commit #158 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
