@@ -473,3 +473,4 @@ Commit #471 | Meme: Deleting code is better than writing code.
 Commit #472 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #473 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #474 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
+Commit #475 | Meme: In case of fire: git commit, git push, leave building.
