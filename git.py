@@ -571,3 +571,4 @@ Commit #569 | Meme: 99 little bugs in the code. Take one down, patch it around. 
 Commit #570 | Meme: To understand recursion, you must first understand recursion.
 Commit #571 | Meme: It's not a bug, it's an undocumented feature.
 Commit #572 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
+Commit #573 | Meme: Real programmers count from 0.
