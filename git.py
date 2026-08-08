@@ -91,3 +91,4 @@ Commit #89 | Meme: In case of fire: git commit, git push, leave building.
 Commit #90 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #91 | Meme: To understand recursion, you must first understand recursion.
 Commit #92 | Meme: Deleting code is better than writing code.
+Commit #93 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
