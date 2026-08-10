@@ -552,3 +552,4 @@ Commit #550 | Meme: Deleting code is better than writing code.
 Commit #551 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #552 | Meme: To understand recursion, you must first understand recursion.
 Commit #553 | Meme: It's not a bug, it's an undocumented feature.
+Commit #554 | Meme: Real programmers count from 0.
