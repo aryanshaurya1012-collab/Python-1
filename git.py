@@ -317,3 +317,4 @@ Commit #315 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #316 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #317 | Meme: Deleting code is better than writing code.
 Commit #318 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
+Commit #319 | Meme: There are 10 types of people: those who understand binary, and those who don't.
