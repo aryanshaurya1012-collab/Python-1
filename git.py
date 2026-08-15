@@ -115,3 +115,4 @@ Commit #113 | Meme: There are 10 types of people: those who understand binary, a
 Commit #114 | Meme: It's not a bug, it's an undocumented feature.
 Commit #115 | Meme: Deleting code is better than writing code.
 Commit #116 | Meme: To understand recursion, you must first understand recursion.
+Commit #117 | Meme: Why do Java developers wear glasses? Because they don't C#.
