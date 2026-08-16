@@ -288,3 +288,4 @@ Commit #286 | Meme: Software and cathedrals are much the same – first we build
 Commit #287 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #288 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #289 | Meme: Hide and seek champion since 1958: ';' in C/C++
+Commit #290 | Meme: There are 10 types of people: those who understand binary, and those who don't.
