@@ -5,3 +5,4 @@ Commit #3 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #4 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #5 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #6 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
+Commit #7 | Meme: Works on my machine! ¯\_(ツ)_/¯
