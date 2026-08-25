@@ -113,3 +113,4 @@ Commit #111 | Meme: Deleting code is better than writing code.
 Commit #112 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #113 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #114 | Meme: It's not a bug, it's an undocumented feature.
+Commit #115 | Meme: Deleting code is better than writing code.
