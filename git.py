@@ -319,3 +319,4 @@ Commit #317 | Meme: Deleting code is better than writing code.
 Commit #318 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #319 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #320 | Meme: Works on my machine! ¯\_(ツ)_/¯
+Commit #321 | Meme: Real programmers count from 0.
