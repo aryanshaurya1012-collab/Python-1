@@ -320,3 +320,4 @@ Commit #318 | Meme: A SQL query walks into a bar, walks up to two tables and ask
 Commit #319 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #320 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #321 | Meme: Real programmers count from 0.
+Commit #322 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
