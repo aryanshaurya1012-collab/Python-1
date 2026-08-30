@@ -885,3 +885,4 @@ Commit #883 | Meme: A SQL query walks into a bar, walks up to two tables and ask
 Commit #884 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #885 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #886 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #887 | Meme: It's not a bug, it's an undocumented feature.
