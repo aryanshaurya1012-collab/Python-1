@@ -126,3 +126,4 @@ Commit #124 | Meme: Software and cathedrals are much the same – first we build
 Commit #125 | Meme: To understand recursion, you must first understand recursion.
 Commit #126 | Meme: Deleting code is better than writing code.
 Commit #127 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
+Commit #128 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
