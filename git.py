@@ -483,3 +483,4 @@ Commit #481 | Meme: To understand recursion, you must first understand recursion
 Commit #482 | Meme: To understand recursion, you must first understand recursion.
 Commit #483 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #484 | Meme: To understand recursion, you must first understand recursion.
+Commit #485 | Meme: In case of fire: git commit, git push, leave building.
