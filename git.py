@@ -579,3 +579,4 @@ Commit #577 | Meme: Real programmers count from 0.
 Commit #578 | Meme: Real programmers count from 0.
 Commit #579 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #580 | Meme: Hide and seek champion since 1958: ';' in C/C++
+Commit #581 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
