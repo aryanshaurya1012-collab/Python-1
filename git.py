@@ -349,3 +349,4 @@ Commit #347 | Meme: It's not a bug, it's an undocumented feature.
 Commit #348 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #349 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #350 | Meme: In case of fire: git commit, git push, leave building.
+Commit #351 | Meme: Why do Java developers wear glasses? Because they don't C#.
