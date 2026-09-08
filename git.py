@@ -825,3 +825,4 @@ Commit #823 | Meme: There's no place like 127.0.0.1
 Commit #824 | Meme: There's no place like 127.0.0.1
 Commit #825 | Meme: To understand recursion, you must first understand recursion.
 Commit #826 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
+Commit #827 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
