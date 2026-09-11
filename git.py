@@ -896,3 +896,4 @@ Commit #894 | Meme: Software and cathedrals are much the same – first we build
 Commit #895 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #896 | Meme: There's no place like 127.0.0.1
 Commit #897 | Meme: Deleting code is better than writing code.
+Commit #898 | Meme: Hide and seek champion since 1958: ';' in C/C++
