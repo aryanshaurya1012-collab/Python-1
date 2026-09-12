@@ -438,3 +438,4 @@ Commit #436 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #437 | Meme: To understand recursion, you must first understand recursion.
 Commit #438 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #439 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
+Commit #440 | Meme: There's no place like 127.0.0.1
