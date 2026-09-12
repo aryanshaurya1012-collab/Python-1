@@ -894,3 +894,4 @@ Commit #892 | Meme: A SQL query walks into a bar, walks up to two tables and ask
 Commit #893 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #894 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #895 | Meme: Works on my machine! ¯\_(ツ)_/¯
+Commit #896 | Meme: There's no place like 127.0.0.1
