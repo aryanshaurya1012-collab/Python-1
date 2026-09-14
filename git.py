@@ -451,3 +451,4 @@ Commit #449 | Meme: Software and cathedrals are much the same – first we build
 Commit #450 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #451 | Meme: It's not a bug, it's an undocumented feature.
 Commit #452 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
+Commit #453 | Meme: Deleting code is better than writing code.
