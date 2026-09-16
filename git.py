@@ -124,3 +124,4 @@ Commit #122 | Meme: Software and cathedrals are much the same – first we build
 Commit #123 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #124 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #125 | Meme: To understand recursion, you must first understand recursion.
+Commit #126 | Meme: Deleting code is better than writing code.
