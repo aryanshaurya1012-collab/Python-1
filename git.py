@@ -430,3 +430,4 @@ Commit #428 | Meme: In case of fire: git commit, git push, leave building.
 Commit #429 | Meme: It's not a bug, it's an undocumented feature.
 Commit #430 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #431 | Meme: In case of fire: git commit, git push, leave building.
+Commit #432 | Meme: Why do Java developers wear glasses? Because they don't C#.
