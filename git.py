@@ -280,3 +280,4 @@ Commit #278 | Meme: Real programmers count from 0.
 Commit #279 | Meme: There's no place like 127.0.0.1
 Commit #280 | Meme: To understand recursion, you must first understand recursion.
 Commit #281 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
+Commit #282 | Meme: Hide and seek champion since 1958: ';' in C/C++
