@@ -773,3 +773,4 @@ Commit #771 | Meme: Software and cathedrals are much the same – first we build
 Commit #772 | Meme: Deleting code is better than writing code.
 Commit #773 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #774 | Meme: In case of fire: git commit, git push, leave building.
+Commit #775 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
