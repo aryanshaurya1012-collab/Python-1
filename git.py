@@ -342,3 +342,4 @@ Commit #340 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #341 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #342 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #343 | Meme: It's not a bug, it's an undocumented feature.
+Commit #344 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
