@@ -497,3 +497,4 @@ Commit #495 | Meme: Deleting code is better than writing code.
 Commit #496 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #497 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #498 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
+Commit #499 | Meme: To understand recursion, you must first understand recursion.
