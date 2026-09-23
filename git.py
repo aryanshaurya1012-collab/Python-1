@@ -879,3 +879,4 @@ Commit #877 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #878 | Meme: There's no place like 127.0.0.1
 Commit #879 | Meme: It's not a bug, it's an undocumented feature.
 Commit #880 | Meme: There's no place like 127.0.0.1
+Commit #881 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
