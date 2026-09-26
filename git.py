@@ -740,3 +740,4 @@ Commit #738 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #739 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #740 | Meme: It's not a bug, it's an undocumented feature.
 Commit #741 | Meme: To understand recursion, you must first understand recursion.
+Commit #742 | Meme: There are 10 types of people: those who understand binary, and those who don't.
