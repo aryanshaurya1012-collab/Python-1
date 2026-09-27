@@ -996,3 +996,4 @@ Commit #994 | Meme: In case of fire: git commit, git push, leave building.
 Commit #995 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #996 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #997 | Meme: Real programmers count from 0.
+Commit #998 | Meme: Works on my machine! ¯\_(ツ)_/¯
