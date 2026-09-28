@@ -8,3 +8,4 @@ Commit #6 | Meme: Software and cathedrals are much the same – first we build t
 Commit #7 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #8 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #9 | Meme: Real programmers count from 0.
+Commit #10 | Meme: Hide and seek champion since 1958: ';' in C/C++
