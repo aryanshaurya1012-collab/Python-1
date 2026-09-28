@@ -99,3 +99,4 @@ Commit #97 | Meme: 99 little bugs in the code. Take one down, patch it around. 1
 Commit #98 | Meme: To understand recursion, you must first understand recursion.
 Commit #99 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #100 | Meme: Real programmers count from 0.
+Commit #101 | Meme: Real programmers count from 0.
