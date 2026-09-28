@@ -529,3 +529,4 @@ Commit #527 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #528 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #529 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #530 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #531 | Meme: Deleting code is better than writing code.
