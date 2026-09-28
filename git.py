@@ -601,3 +601,4 @@ Commit #599 | Meme: A SQL query walks into a bar, walks up to two tables and ask
 Commit #600 | Meme: There's no place like 127.0.0.1
 Commit #601 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #602 | Meme: Works on my machine! ¯\_(ツ)_/¯
+Commit #603 | Meme: Deleting code is better than writing code.
