@@ -705,3 +705,4 @@ Commit #703 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #704 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #705 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #706 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
+Commit #707 | Meme: Real programmers count from 0.
