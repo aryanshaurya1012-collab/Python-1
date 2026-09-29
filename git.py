@@ -41,3 +41,4 @@ Commit #39 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #40 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #41 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #42 | Meme: Hide and seek champion since 1958: ';' in C/C++
+Commit #43 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
