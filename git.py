@@ -120,3 +120,4 @@ Commit #118 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #119 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #120 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #121 | Meme: Deleting code is better than writing code.
+Commit #122 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
