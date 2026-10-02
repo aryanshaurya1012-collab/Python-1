@@ -207,3 +207,4 @@ Commit #205 | Meme: To understand recursion, you must first understand recursion
 Commit #206 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #207 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #208 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
+Commit #209 | Meme: Deleting code is better than writing code.
