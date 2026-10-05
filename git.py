@@ -28,3 +28,4 @@ Commit #26 | Meme: My code doesn't work, I have no idea why. My code works, I ha
 Commit #27 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #28 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #29 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #30 | Meme: It's not a bug, it's an undocumented feature.
