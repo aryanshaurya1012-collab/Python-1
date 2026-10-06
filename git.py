@@ -645,3 +645,4 @@ Commit #643 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #644 | Meme: In case of fire: git commit, git push, leave building.
 Commit #645 | Meme: Deleting code is better than writing code.
 Commit #646 | Meme: Deleting code is better than writing code.
+Commit #647 | Meme: Why do Java developers wear glasses? Because they don't C#.
