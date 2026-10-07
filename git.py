@@ -782,3 +782,4 @@ Commit #780 | Meme: Real programmers count from 0.
 Commit #781 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #782 | Meme: In case of fire: git commit, git push, leave building.
 Commit #783 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
+Commit #784 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
