@@ -709,3 +709,4 @@ Commit #707 | Meme: Real programmers count from 0.
 Commit #708 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #709 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #710 | Meme: It's not a bug, it's an undocumented feature.
+Commit #711 | Meme: Real programmers count from 0.
