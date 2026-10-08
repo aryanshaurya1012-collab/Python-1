@@ -754,3 +754,4 @@ Commit #752 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #753 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #754 | Meme: There's no place like 127.0.0.1
 Commit #755 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
+Commit #756 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
