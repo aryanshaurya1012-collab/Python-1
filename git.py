@@ -632,3 +632,4 @@ Commit #630 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #631 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #632 | Meme: To understand recursion, you must first understand recursion.
 Commit #633 | Meme: Real programmers count from 0.
+Commit #634 | Meme: Deleting code is better than writing code.
