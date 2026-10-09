@@ -766,3 +766,4 @@ Commit #764 | Meme: Real programmers count from 0.
 Commit #765 | Meme: In case of fire: git commit, git push, leave building.
 Commit #766 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #767 | Meme: Deleting code is better than writing code.
+Commit #768 | Meme: Real programmers count from 0.
