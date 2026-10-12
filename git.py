@@ -559,3 +559,4 @@ Commit #557 | Meme: There's no place like 127.0.0.1
 Commit #558 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #559 | Meme: To understand recursion, you must first understand recursion.
 Commit #560 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #561 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
