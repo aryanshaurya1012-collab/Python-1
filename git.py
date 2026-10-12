@@ -208,3 +208,4 @@ Commit #206 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #207 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #208 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #209 | Meme: Deleting code is better than writing code.
+Commit #210 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
