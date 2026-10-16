@@ -576,3 +576,4 @@ Commit #574 | Meme: Software and cathedrals are much the same – first we build
 Commit #575 | Meme: Real programmers count from 0.
 Commit #576 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #577 | Meme: Real programmers count from 0.
+Commit #578 | Meme: Real programmers count from 0.
