@@ -970,3 +970,4 @@ Commit #968 | Meme: There's no place like 127.0.0.1
 Commit #969 | Meme: To understand recursion, you must first understand recursion.
 Commit #970 | Meme: In case of fire: git commit, git push, leave building.
 Commit #971 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
+Commit #972 | Meme: Hide and seek champion since 1958: ';' in C/C++
