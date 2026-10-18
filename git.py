@@ -266,3 +266,4 @@ Commit #264 | Meme: To understand recursion, you must first understand recursion
 Commit #265 | Meme: To understand recursion, you must first understand recursion.
 Commit #266 | Meme: Deleting code is better than writing code.
 Commit #267 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
+Commit #268 | Meme: Hide and seek champion since 1958: ';' in C/C++
