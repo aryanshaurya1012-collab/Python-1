@@ -464,3 +464,4 @@ Commit #462 | Meme: Deleting code is better than writing code.
 Commit #463 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #464 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #465 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
+Commit #466 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
