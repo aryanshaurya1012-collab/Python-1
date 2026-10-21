@@ -630,3 +630,4 @@ Commit #628 | Meme: To understand recursion, you must first understand recursion
 Commit #629 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #630 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #631 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
+Commit #632 | Meme: To understand recursion, you must first understand recursion.
