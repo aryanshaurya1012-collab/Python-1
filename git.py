@@ -770,3 +770,4 @@ Commit #768 | Meme: Real programmers count from 0.
 Commit #769 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #770 | Meme: In case of fire: git commit, git push, leave building.
 Commit #771 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
+Commit #772 | Meme: Deleting code is better than writing code.
