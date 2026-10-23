@@ -599,3 +599,4 @@ Commit #597 | Meme: My code doesn't work, I have no idea why. My code works, I h
 Commit #598 | Meme: Deleting code is better than writing code.
 Commit #599 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #600 | Meme: There's no place like 127.0.0.1
+Commit #601 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
