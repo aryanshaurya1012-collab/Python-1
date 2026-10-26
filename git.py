@@ -517,3 +517,4 @@ Commit #515 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #516 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #517 | Meme: There's no place like 127.0.0.1
 Commit #518 | Meme: It's not a bug, it's an undocumented feature.
+Commit #519 | Meme: There are 10 types of people: those who understand binary, and those who don't.
