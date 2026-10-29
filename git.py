@@ -193,3 +193,4 @@ Commit #191 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #192 | Meme: It's not a bug, it's an undocumented feature.
 Commit #193 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #194 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
+Commit #195 | Meme: In case of fire: git commit, git push, leave building.
