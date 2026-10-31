@@ -355,3 +355,4 @@ Commit #353 | Meme: To understand recursion, you must first understand recursion
 Commit #354 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #355 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #356 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
+Commit #357 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
