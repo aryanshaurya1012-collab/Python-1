@@ -238,3 +238,4 @@ Commit #236 | Meme: It's not a bug, it's an undocumented feature.
 Commit #237 | Meme: There's no place like 127.0.0.1
 Commit #238 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #239 | Meme: There are 10 types of people: those who understand binary, and those who don't.
+Commit #240 | Meme: It's not a bug, it's an undocumented feature.
