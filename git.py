@@ -655,3 +655,4 @@ Commit #653 | Meme: To understand recursion, you must first understand recursion
 Commit #654 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #655 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #656 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
+Commit #657 | Meme: Real programmers count from 0.
