@@ -675,3 +675,4 @@ Commit #673 | Meme: 99 little bugs in the code. Take one down, patch it around. 
 Commit #674 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #675 | Meme: Deleting code is better than writing code.
 Commit #676 | Meme: Real programmers count from 0.
+Commit #677 | Meme: There's no place like 127.0.0.1
