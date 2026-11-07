@@ -22,3 +22,4 @@ Commit #20 | Meme: There's no place like 127.0.0.1
 Commit #21 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #22 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #23 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
+Commit #24 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
