@@ -49,3 +49,4 @@ Commit #47 | Meme: Deleting code is better than writing code.
 Commit #48 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #49 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #50 | Meme: There's no place like 127.0.0.1
+Commit #51 | Meme: Deleting code is better than writing code.
