@@ -413,3 +413,4 @@ Commit #411 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #412 | Meme: Deleting code is better than writing code.
 Commit #413 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #414 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #415 | Meme: Deleting code is better than writing code.
