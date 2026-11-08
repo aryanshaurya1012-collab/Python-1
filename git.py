@@ -834,3 +834,4 @@ Commit #832 | Meme: Programming is 10% writing code and 90% understanding why it
 Commit #833 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #834 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #835 | Meme: Works on my machine! ¯\_(ツ)_/¯
+Commit #836 | Meme: Real programmers count from 0.
