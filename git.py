@@ -536,3 +536,4 @@ Commit #534 | Meme: There are 10 types of people: those who understand binary, a
 Commit #535 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #536 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #537 | Meme: Works on my machine! ¯\_(ツ)_/¯
+Commit #538 | Meme: There are 10 types of people: those who understand binary, and those who don't.
