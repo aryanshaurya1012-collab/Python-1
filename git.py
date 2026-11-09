@@ -211,3 +211,4 @@ Commit #209 | Meme: Deleting code is better than writing code.
 Commit #210 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #211 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
 Commit #212 | Meme: Real programmers count from 0.
+Commit #213 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
