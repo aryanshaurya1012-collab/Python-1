@@ -592,3 +592,4 @@ Commit #590 | Meme: My code doesn't work, I have no idea why. My code works, I h
 Commit #591 | Meme: Real programmers count from 0.
 Commit #592 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #593 | Meme: Real programmers count from 0.
+Commit #594 | Meme: Real programmers count from 0.
