@@ -936,3 +936,4 @@ Commit #934 | Meme: A SQL query walks into a bar, walks up to two tables and ask
 Commit #935 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #936 | Meme: It's not a bug, it's an undocumented feature.
 Commit #937 | Meme: Deleting code is better than writing code.
+Commit #938 | Meme: To understand recursion, you must first understand recursion.
