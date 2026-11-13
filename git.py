@@ -218,3 +218,4 @@ Commit #216 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #217 | Meme: Deleting code is better than writing code.
 Commit #218 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #219 | Meme: It's not a bug, it's an undocumented feature.
+Commit #220 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
