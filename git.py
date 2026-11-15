@@ -677,3 +677,4 @@ Commit #675 | Meme: Deleting code is better than writing code.
 Commit #676 | Meme: Real programmers count from 0.
 Commit #677 | Meme: There's no place like 127.0.0.1
 Commit #678 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #679 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
