@@ -56,3 +56,4 @@ Commit #54 | Meme: To understand recursion, you must first understand recursion.
 Commit #55 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #56 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #57 | Meme: There are 10 types of people: those who understand binary, and those who don't.
+Commit #58 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
