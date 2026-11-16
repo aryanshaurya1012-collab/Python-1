@@ -932,3 +932,4 @@ Commit #930 | Meme: There's no place like 127.0.0.1
 Commit #931 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #932 | Meme: There's no place like 127.0.0.1
 Commit #933 | Meme: It's not a bug, it's an undocumented feature.
+Commit #934 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
