@@ -723,3 +723,4 @@ Commit #721 | Meme: Deleting code is better than writing code.
 Commit #722 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #723 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #724 | Meme: It's not a bug, it's an undocumented feature.
+Commit #725 | Meme: Real programmers count from 0.
