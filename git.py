@@ -964,3 +964,4 @@ Commit #962 | Meme: In case of fire: git commit, git push, leave building.
 Commit #963 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #964 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #965 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
+Commit #966 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
