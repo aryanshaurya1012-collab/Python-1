@@ -968,3 +968,4 @@ Commit #966 | Meme: 99 little bugs in the code. Take one down, patch it around. 
 Commit #967 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #968 | Meme: There's no place like 127.0.0.1
 Commit #969 | Meme: To understand recursion, you must first understand recursion.
+Commit #970 | Meme: In case of fire: git commit, git push, leave building.
