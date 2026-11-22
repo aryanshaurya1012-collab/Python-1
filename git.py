@@ -685,3 +685,4 @@ Commit #683 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #684 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #685 | Meme: To understand recursion, you must first understand recursion.
 Commit #686 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
+Commit #687 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
