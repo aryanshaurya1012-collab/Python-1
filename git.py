@@ -981,3 +981,4 @@ Commit #979 | Meme: 99 little bugs in the code. Take one down, patch it around. 
 Commit #980 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #981 | Meme: In case of fire: git commit, git push, leave building.
 Commit #982 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #983 | Meme: It's not a bug, it's an undocumented feature.
