@@ -436,3 +436,4 @@ Commit #434 | Meme: My code doesn't work, I have no idea why. My code works, I h
 Commit #435 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #436 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #437 | Meme: To understand recursion, you must first understand recursion.
+Commit #438 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
