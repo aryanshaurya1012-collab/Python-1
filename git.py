@@ -641,3 +641,4 @@ Commit #639 | Meme: Software and cathedrals are much the same – first we build
 Commit #640 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #641 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #642 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
+Commit #643 | Meme: Hide and seek champion since 1958: ';' in C/C++
