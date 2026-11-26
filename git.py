@@ -892,3 +892,4 @@ Commit #890 | Meme: In case of fire: git commit, git push, leave building.
 Commit #891 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #892 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #893 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
+Commit #894 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
