@@ -257,3 +257,4 @@ Commit #255 | Meme: There's no place like 127.0.0.1
 Commit #256 | Meme: There are 10 types of people: those who understand binary, and those who don't.
 Commit #257 | Meme: Hide and seek champion since 1958: ';' in C/C++
 Commit #258 | Meme: There's no place like 127.0.0.1
+Commit #259 | Meme: Hide and seek champion since 1958: ';' in C/C++
