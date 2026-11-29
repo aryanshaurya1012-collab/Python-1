@@ -216,3 +216,4 @@ Commit #214 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #215 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #216 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #217 | Meme: Deleting code is better than writing code.
+Commit #218 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
