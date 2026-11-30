@@ -985,3 +985,4 @@ Commit #983 | Meme: It's not a bug, it's an undocumented feature.
 Commit #984 | Meme: Real programmers count from 0.
 Commit #985 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #986 | Meme: Real programmers count from 0.
+Commit #987 | Meme: To understand recursion, you must first understand recursion.
