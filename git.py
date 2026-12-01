@@ -236,3 +236,4 @@ Commit #234 | Meme: A SQL query walks into a bar, walks up to two tables and ask
 Commit #235 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #236 | Meme: It's not a bug, it's an undocumented feature.
 Commit #237 | Meme: There's no place like 127.0.0.1
+Commit #238 | Meme: Hide and seek champion since 1958: ';' in C/C++
