@@ -371,3 +371,4 @@ Commit #369 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #370 | Meme: To understand recursion, you must first understand recursion.
 Commit #371 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
 Commit #372 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
+Commit #373 | Meme: Hide and seek champion since 1958: ';' in C/C++
